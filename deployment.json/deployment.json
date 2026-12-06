@@ -1,0 +1,10 @@
+{
+  "contract": "AgentDecisionLog",
+  "chain": "sepolia",
+  "chainId": 11155111,
+  "contractAddress": "0xd2692B8A41eD8a78d5F5C92CD234eb58723b830E",
+  "deployer": "0x7bd07aD7d8f34Ce05203d46108332313980C3De8",
+  "txHash": "0x4b53d643850952cb7a90b069c0ad6409e8baf6c875778bce78126277325dc3fe",
+  "blockNumber": 12279595,
+  "deployedAt": "2026-12-06T02:28:12.183Z"
+}
