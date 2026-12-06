@@ -1,0 +1,4 @@
+node_modules/
+artifacts/
+.env
+deployer-key.txt
